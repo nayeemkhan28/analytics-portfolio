@@ -24,8 +24,8 @@ resolved=sum(x[2] for x in out);met=sum(x[3] for x in out);opened=sum(x[4] for x
 (p/'results.json').write_text(json.dumps({'as_of':cut.isoformat(),'columns':['team','created','resolved','resolved_within_sla','open','open_overdue'],'teams':out,'totals':{'created':120,'resolved':resolved,'met_sla':met,'resolved_sla_pct':100*met/resolved,'open':opened,'open_overdue':overdue},'checks':'passed: unique keys, status reconciliation, Python/SQL SLA boundary and overdue reconciliation, team totals'},indent=2))
 svg='<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600"><rect width="1000" height="600" fill="#112033"/><g font-family="Arial" fill="#f5f8ff"><text x="40" y="50" font-size="28">Service operations | KPI reporting</text><text x="40" y="85">Synthetic October 2025 intake | As of 1 November 2025 00:00 UTC</text>'
 svg+=f'<text x="40" y="145" font-size="25">120 created    {resolved} resolved    {opened} open    {overdue} open overdue</text><text x="40" y="205" font-size="22">Resolved tickets meeting SLA by team</text>'
-for i,(t,n,res,met,o,ov) in enumerate(out):
- y=265+i*80;rate=100*met/res;svg+=f'<text x="40" y="{y}">{t} ({met}/{res})</text><rect x="250" y="{y-22}" width="{rate*6}" height="30" fill="#4ed6b5"/><text x="{265+rate*6}" y="{y}">{rate:.1f}%</text>'
+for i,(t,n,res,team_met,o,ov) in enumerate(out):
+ y=265+i*80;rate=100*team_met/res;svg+=f'<text x="40" y="{y}">{t} ({team_met}/{res})</text><rect x="250" y="{y-22}" width="{rate*6}" height="30" fill="#4ed6b5"/><text x="{265+rate*6}" y="{y}">{rate:.1f}%</text>'
 svg+='<text x="40" y="535">Resolved SLA excludes open tickets; overdue backlog is shown separately.</text><text x="40" y="575">Calendar-hour targets are fictional business rules, not contractual service commitments.</text></g></svg>'; (p/'dashboard.svg').write_text(svg)
 (p/'README.md').write_text(f'''# Service operations: business requirements and KPI reporting
 
