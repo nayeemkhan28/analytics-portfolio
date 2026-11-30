@@ -13,7 +13,7 @@ Current assumed process: export cases → manually count statuses → circulate 
 |R02|Must|Resolved SLA = resolved within target / resolved; empty denominator returns blank|SQL resolved_within_sla and resolved; Power BI guide|24-hour target and exactly 24 elapsed hours passes; 24h1s fails|
 |R03|Must|Open = no resolution at cutoff; overdue if age strictly greater than target|SQL open/open_overdue; independent Python check|Exactly 24h age is not overdue for 24h target; 24h1s is|
 |R04|Must|Show open backlog separately from resolved compliance|Dashboard cards and subtitle|101 resolved + 19 open = 120; 19 open overdue|
-|R05|Must|Team filtering preserves weighted totals|SQL grouped counts; DAX ratios of sums|Total compliance = 23/101, not average of team percentages|
+|R05|Must|Team filtering preserves weighted totals|SQL grouped counts; DAX ratios of sums|Total compliance = 59/101, not average of team percentages|
 |R06|Should|Display snapshot timestamp, population and target basis|README and dashboard footnotes|October-created cohort, fixed UTC cutoff and calendar-hour basis visible|
 |R07|Must|Reject duplicate keys, negative durations and invalid targets on live ingestion|Production acceptance specification|Duplicate key, resolution before creation or target <=0 prevents refresh; not a deployed ingestion service|
 
