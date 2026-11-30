@@ -6,7 +6,7 @@ Original synthetic business analyst case study with a traceable reporting specif
 A fictional support manager needs a consistent weekly service report. Teams currently mix resolved-ticket SLA compliance with open backlog, hiding overdue work. This project defines the reporting contract, builds an illustrative scorecard, and supplies acceptance tests.
 
 ## Findings
-The October intake contains 120 tickets: 101 resolved and 19 open at 2025-11-01 00:00 UTC. 23/101 resolved tickets met SLA (22.77%); 19 open tickets were overdue. These are generated scenario results, not actual service performance.
+The October intake contains 120 tickets: 101 resolved and 19 open at 2025-11-01 00:00 UTC. 59/101 resolved tickets met SLA (58.42%); 19 open tickets were overdue. These are generated scenario results, not actual service performance.
 
 ![Service scorecard](dashboard.svg)
 
