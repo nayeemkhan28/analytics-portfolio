@@ -1,0 +1,46 @@
+{
+  "as_of": "2025-11-01T00:00:00",
+  "columns": [
+    "team",
+    "created",
+    "resolved",
+    "resolved_within_sla",
+    "open",
+    "open_overdue"
+  ],
+  "teams": [
+    [
+      "Accounts",
+      40,
+      33,
+      13,
+      7,
+      7
+    ],
+    [
+      "Billing",
+      40,
+      34,
+      23,
+      6,
+      6
+    ],
+    [
+      "Technical",
+      40,
+      34,
+      23,
+      6,
+      6
+    ]
+  ],
+  "totals": {
+    "created": 120,
+    "resolved": 101,
+    "met_sla": 59,
+    "resolved_sla_pct": 58.415841584158414,
+    "open": 19,
+    "open_overdue": 19
+  },
+  "checks": "passed: unique keys, status reconciliation, Python/SQL SLA boundary and overdue reconciliation, team totals"
+}
