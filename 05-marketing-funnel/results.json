@@ -1,0 +1,61 @@
+{
+  "columns": [
+    "channel",
+    "impressions",
+    "clicks",
+    "orders",
+    "spend_cents",
+    "revenue_cents",
+    "ctr_pct",
+    "click_to_order_pct",
+    "cost_per_order_cad",
+    "roas"
+  ],
+  "channels": [
+    [
+      "Display",
+      343403,
+      2817,
+      23,
+      154935,
+      220118,
+      0.8203189838178466,
+      0.8164714235001775,
+      67.36304347826086,
+      1.4207119114467357
+    ],
+    [
+      "Search",
+      341745,
+      13583,
+      627,
+      2173280,
+      5818442,
+      3.974600945149161,
+      4.616064197894427,
+      34.6615629984051,
+      2.6772629389678273
+    ],
+    [
+      "Social",
+      355741,
+      7027,
+      164,
+      632430,
+      1538649,
+      1.975313500552368,
+      2.333855130212039,
+      38.56280487804878,
+      2.4329158958303685
+    ]
+  ],
+  "totals": {
+    "impressions": 1040889,
+    "clicks": 23427,
+    "orders": 814,
+    "spend_cents": 2960645,
+    "revenue_cents": 7577209
+  },
+  "roas": 2.5593102178748213,
+  "validation": "passed: 84 unique date-channel keys, funnel bounds, monetary bounds, channel-total reconciliation, independent ROAS and zero-denominator fixture"
+}
