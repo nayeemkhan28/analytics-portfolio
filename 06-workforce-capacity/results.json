@@ -1,0 +1,49 @@
+{
+  "columns": [
+    "team",
+    "available",
+    "demand",
+    "assigned",
+    "uncovered",
+    "planned_utilization_pct",
+    "unused"
+  ],
+  "teams": [
+    [
+      "Analytics",
+      1744,
+      1452,
+      1450,
+      2,
+      83.14220183486239,
+      294
+    ],
+    [
+      "Delivery",
+      3056,
+      2864,
+      2836,
+      28,
+      92.80104712041884,
+      220
+    ],
+    [
+      "Support",
+      2376,
+      2389,
+      2312,
+      77,
+      97.3063973063973,
+      64
+    ]
+  ],
+  "totals": {
+    "available": 7176,
+    "demand": 6705,
+    "assigned": 6598,
+    "uncovered": 107,
+    "unused": 578,
+    "planned_utilization_pct": 91.9453734671126
+  },
+  "validation": "passed: unique keys, nonnegative hours, capacity and demand reconciliations, weighted totals, zero-denominator and non-netting fixtures"
+}
