@@ -1,0 +1,6 @@
+order_id,source_rows,target_rows,source_cents,target_cents,delta_cents,status
+7,1,0,10875,0,-10875,source_only
+15,1,2,11875,23750,11875,duplicate_key
+20,1,1,12500,13000,500,amount_mismatch
+42,1,0,15250,0,-15250,source_only
+101,0,1,0,9900,9900,target_only
