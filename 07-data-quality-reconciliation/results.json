@@ -1,0 +1,63 @@
+{
+  "source_rows": 100,
+  "target_rows": 100,
+  "union_keys": 101,
+  "matched_keys": 96,
+  "matched_union_key_pct": 95.04950495049505,
+  "target_minus_source_cents": -3850,
+  "status_counts": {
+    "amount_mismatch": 1,
+    "duplicate_key": 1,
+    "matched": 96,
+    "source_only": 2,
+    "target_only": 1
+  },
+  "exceptions": [
+    {
+      "order_id": 7,
+      "source_rows": 1,
+      "target_rows": 0,
+      "source_cents": 10875,
+      "target_cents": 0,
+      "delta_cents": -10875,
+      "status": "source_only"
+    },
+    {
+      "order_id": 15,
+      "source_rows": 1,
+      "target_rows": 2,
+      "source_cents": 11875,
+      "target_cents": 23750,
+      "delta_cents": 11875,
+      "status": "duplicate_key"
+    },
+    {
+      "order_id": 20,
+      "source_rows": 1,
+      "target_rows": 1,
+      "source_cents": 12500,
+      "target_cents": 13000,
+      "delta_cents": 500,
+      "status": "amount_mismatch"
+    },
+    {
+      "order_id": 42,
+      "source_rows": 1,
+      "target_rows": 0,
+      "source_cents": 15250,
+      "target_cents": 0,
+      "delta_cents": -15250,
+      "status": "source_only"
+    },
+    {
+      "order_id": 101,
+      "source_rows": 0,
+      "target_rows": 1,
+      "source_cents": 0,
+      "target_cents": 9900,
+      "delta_cents": 9900,
+      "status": "target_only"
+    }
+  ],
+  "checks": "passed: planted exception identities, no fan-out, per-side amount conservation, delta reconciliation, offsetting-error fixture"
+}
