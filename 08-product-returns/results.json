@@ -1,0 +1,55 @@
+{
+  "columns": [
+    "category",
+    "sale_lines",
+    "sold_units",
+    "sales_cents",
+    "returned_units",
+    "refund_cents",
+    "unit_return_pct",
+    "refund_pct"
+  ],
+  "categories": [
+    [
+      "Apparel",
+      50,
+      131,
+      589500,
+      21,
+      94500,
+      16.03053435114504,
+      16.03053435114504
+    ],
+    [
+      "Electronics",
+      50,
+      136,
+      2448000,
+      18,
+      324000,
+      13.235294117647058,
+      13.235294117647058
+    ],
+    [
+      "Home",
+      50,
+      124,
+      992000,
+      19,
+      152000,
+      15.32258064516129,
+      15.32258064516129
+    ]
+  ],
+  "totals": {
+    "sale_lines": 150,
+    "return_events": 26,
+    "sold_units": 391,
+    "sales_cents": 4029500,
+    "returned_units": 58,
+    "refund_cents": 570500,
+    "unit_return_pct": 14.83375959079284,
+    "refund_pct": 14.158084129544608
+  },
+  "checks": "passed: unique keys, return foreign keys, quantity and refund bounds, date ordering, aggregate conservation, zero-denominator fixture"
+}
